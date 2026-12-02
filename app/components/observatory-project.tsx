@@ -193,7 +193,7 @@ export function ObservatoryProject() {
 
 
           <p id="observatory-summary">
-            The Observatory is a real-time OpenGL renderer I built from the{" "}
+            I built The Observatory by combining the{" "}
             <a
               className="project-link"
               href="https://learnopengl.com/"
@@ -202,7 +202,7 @@ export function ObservatoryProject() {
             >
               LearnOpenGL
             </a>{" "}
-            tutorials into one interactive space. Users can freely explore 
+            tutorials into one interactive 3D environment. Users can freely explore 
             the scene in first person and play around with the lighting, 
             post-processing, material and debugging features in a sandbox style 
             setting. The scene includes model loading, multiple light types, 

@@ -229,7 +229,7 @@ export function KaruProject() {
               </div>
               <div>
                 <dt>Status</dt>
-                <dd>In development. Try it in the browser: no account, progress stays on your device.</dd>
+                <dd>In development</dd>
               </div>
               <div>
                 <dt>Team</dt>

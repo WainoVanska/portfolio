@@ -680,7 +680,8 @@ img {
   margin-top: 1.25rem;
 }
 
-.project-writeup a {
+.project-writeup a,
+.about-layout a {
   color: var(--accent);
   font-weight: 600;
   text-decoration: underline;
@@ -689,7 +690,9 @@ img {
 }
 
 .project-writeup a:hover,
-.project-writeup a:focus-visible {
+.project-writeup a:focus-visible,
+.about-layout a:hover,
+.about-layout a:focus-visible {
   color: var(--text);
 }
 

@@ -88,7 +88,15 @@ export default function Home() {
               with a <span className="text-accent">minor in Mathematics</span>.
               I started in Information Technology and transferred to Computer
               Science after the first year. Before programming, I spent my teens
-              and early twenties acting in TV and film and making my own music.
+              and early twenties acting in{" "}
+              <a
+                href="https://www.imdb.com/name/nm10563215/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                TV and film
+              </a>{" "}
+              and making my own music.
             </p>
 
             <p>
