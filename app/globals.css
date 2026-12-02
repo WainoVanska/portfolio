@@ -728,7 +728,8 @@ img {
 
 .skill-groups {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  /* Graphics (2 items) and Tools & Engines (3 items) share the second row. */
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   width: min(900px, 100%);
   margin-inline: auto;
   column-gap: 0;
@@ -760,6 +761,10 @@ img {
 
 .skill-group:first-child .skills-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.skill-group:last-child .skills-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .skill-item {

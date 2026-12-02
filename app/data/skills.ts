@@ -42,6 +42,11 @@ export const skillGroups: readonly SkillGroup[] = [
     skills: [
       { name: "Figma", icon: "/skills/figma.svg", label: "Figma" },
       { name: "Unity", icon: "/skills/unity.svg", label: "Unity" },
+      {
+        name: "Nsight Graphics",
+        icon: "/skills/nsight-graphics.png",
+        label: "NVIDIA Nsight Graphics",
+      },
     ],
   },
 ];
