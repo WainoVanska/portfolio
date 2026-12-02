@@ -16,7 +16,6 @@ export function IntroOverlay() {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- the overlay only exists client-side once the head script chose to show it
     setActive(true);
 
-    let hideTimer: number | undefined;
     let fadeTimer: number | undefined;
     let done = false;
 
@@ -31,7 +30,7 @@ export function IntroOverlay() {
       }, FADE_MS);
     }
     skipRef.current = finish;
-    hideTimer = window.setTimeout(finish, SHOW_MS);
+    const hideTimer = window.setTimeout(finish, SHOW_MS);
 
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") finish();
