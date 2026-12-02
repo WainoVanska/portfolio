@@ -6,7 +6,11 @@ import { useEffect, useRef } from "react";
 // software rasteriser: sample the surface, rotate, project, z-buffer, shade.
 
 const CELL_WIDTH = 0.6; // JetBrains Mono advance width per em
-const FRAME_MS = 40; // ~25 fps
+// Drawn on requestAnimationFrame, capped at 60 fps (the small margin keeps a
+// 60 Hz display from skipping frames on timing jitter).
+const MIN_FRAME_MS = 1000 / 60 - 2;
+// Momentum was tuned at 25 fps; it is scaled by elapsed time so it feels the same at any frame rate.
+const MOMENTUM_FRAME_S = 0.04;
 const ASSEMBLE_MS = 1400;
 const IDLE_SPIN = 0.9; // rad/s
 
@@ -162,12 +166,14 @@ export function AsciiW({
     function draw(now: number) {
       const dt = Math.min(0.05, (now - last) / 1000);
       last = now;
+      const frames = dt / MOMENTUM_FRAME_S;
       if (!dragging && !reduce) {
-        yaw += IDLE_SPIN * speed * dt + vel;
-        vel *= 0.94;
+        yaw += IDLE_SPIN * speed * dt + vel * frames;
+        vel *= Math.pow(0.94, frames);
       }
-      tiltX += (targetX - tiltX) * 0.08;
-      tiltY += (targetY - tiltY) * 0.08;
+      const ease = 1 - Math.pow(1 - 0.08, frames);
+      tiltX += (targetX - tiltX) * ease;
+      tiltY += (targetY - tiltY) * ease;
 
       const pitch = cfg.tilt + tiltY;
       const ry = yaw + tiltX;
@@ -220,18 +226,20 @@ export function AsciiW({
       pre!.textContent = out;
     }
 
-    function tick() {
-      draw(performance.now());
+    function tick(now: number) {
+      timer = window.requestAnimationFrame(tick);
+      if (now - last < MIN_FRAME_MS) return;
+      draw(now);
     }
 
     function run() {
       if (reduce || timer !== undefined || !visible || document.hidden) return;
       last = performance.now();
-      timer = window.setInterval(tick, FRAME_MS);
+      timer = window.requestAnimationFrame(tick);
     }
 
     function stop() {
-      if (timer !== undefined) window.clearInterval(timer);
+      if (timer !== undefined) window.cancelAnimationFrame(timer);
       timer = undefined;
     }
 
