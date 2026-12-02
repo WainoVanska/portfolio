@@ -689,6 +689,11 @@ img {
   transition: color 160ms ease;
 }
 
+/* Inter at 600 reads much heavier than the cards' Bahnschrift; match the About accents instead. */
+.about-layout a {
+  font-weight: inherit;
+}
+
 .project-writeup a:hover,
 .project-writeup a:focus-visible,
 .about-layout a:hover,
