@@ -208,8 +208,8 @@ export function ObservatoryProject() {
             setting. The scene includes model loading, multiple light types, 
             directional and point shadows, normal and parallax mapping, 
             transparency, instancing, HDR, bloom, and post-processing. I also
-            profiled the renderer with NVIDIA Nsight Graphics and optimized its
-            most expensive pass, the bloom blur, from 1.31 ms to 0.26 ms.
+            profiled the renderer with NVIDIA Nsight Graphics and optimized the 
+            most expensive pass (bloom blur) from 1.31 ms to 0.26 ms.
           </p>
 
           <p>

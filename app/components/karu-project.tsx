@@ -224,10 +224,6 @@ export function KaruProject() {
                 <dd>React, TypeScript, Supabase, IndexedDB, FSRS</dd>
               </div>
               <div>
-                <dt>Content</dt>
-                <dd>karu 5000: 5,000 words ranked by frequency (JMdict, Tatoeba)</dd>
-              </div>
-              <div>
                 <dt>Status</dt>
                 <dd>In development</dd>
               </div>
