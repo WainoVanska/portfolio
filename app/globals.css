@@ -496,7 +496,7 @@ img {
   min-width: 0;
 }
 
-.project-card-content h2 {
+.project-card-content :is(h2, h3) {
   margin: 0;
   font-family: var(--display-tech);
   font-size: clamp(1.7rem, 2.7vw, 2.35rem);
@@ -580,6 +580,65 @@ img {
   line-height: 1;
 }
 
+/* Finished smaller projects: one still picture and an always visible summary, no video. */
+.small-projects {
+  margin-top: 56px;
+}
+
+.small-projects-label {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 400;
+}
+
+.small-project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.small-project-card .project-card-content {
+  padding: 56px 16px 14px;
+}
+
+.small-project-card .project-card-content h3 {
+  font-size: 1.5rem;
+}
+
+.small-project-card .project-subtitle {
+  margin-top: 5px;
+  font-size: 0.98rem;
+}
+
+.small-project-card .project-repo svg {
+  width: 24px;
+  height: 24px;
+}
+
+.small-project-poster {
+  object-position: center top;
+}
+
+.small-project-summary,
+.small-project-built {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-family: var(--display-tech);
+  font-size: 1.02rem;
+  font-stretch: semi-condensed;
+  line-height: 1.6;
+}
+
+.small-project-built {
+  margin-top: 8px;
+  color: var(--text);
+}
+
 .project-writeup {
   display: grid;
   grid-template-rows: 0fr;
@@ -599,6 +658,7 @@ img {
 }
 
 .project-entry:hover .project-writeup,
+.project-entry[data-open] .project-writeup,
 .project-entry:focus-within .project-writeup {
   grid-template-rows: 1fr;
   opacity: 1;
@@ -606,6 +666,7 @@ img {
 }
 
 .project-entry:hover .project-writeup-inner,
+.project-entry[data-open] .project-writeup-inner,
 .project-entry:focus-within .project-writeup-inner {
   padding-top: 34px;
 }
@@ -1013,6 +1074,10 @@ html[data-intro="on"] .intro-overlay {
     width: min(100% - 32px, 620px);
   }
 
+  .small-project-grid {
+    grid-template-columns: 1fr;
+  }
+
 }
 
 @media (max-width: 620px) {
@@ -1037,11 +1102,21 @@ html[data-intro="on"] .intro-overlay {
     aspect-ratio: auto;
   }
 
+  .small-project-card {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+  }
+
   .project-card-content {
     flex-direction: column;
     align-items: flex-start;
     gap: 12px;
     padding: 72px 20px 18px;
+  }
+
+  .small-project-card .project-card-content {
+    flex-direction: row;
+    align-items: flex-end;
   }
 
   .project-writeup {
@@ -1054,6 +1129,7 @@ html[data-intro="on"] .intro-overlay {
   }
 
   .project-entry:hover .project-writeup-inner,
+  .project-entry[data-open] .project-writeup-inner,
   .project-entry:focus-within .project-writeup-inner {
     padding-top: 28px;
   }

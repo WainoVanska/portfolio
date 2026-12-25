@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="17">
+<title>Extra tokens for one task. One long file: 2,393 with 100 rules, 5,879 with 300 and 18,864 with 1,000. Nexus: 848 at every size.</title>
+<rect width="640" height="400" fill="#101310"/>
+<path d="M40 232H600M40 176H600M40 120H600M40 64H600" stroke="#1c211d"/>
+<path d="M60 206.9 169 170.8 550 36" fill="none" stroke="#9da69d" stroke-width="3" stroke-linejoin="round"/>
+<path d="M60 222.9H550" fill="none" stroke="#72d572" stroke-width="3"/>
+<g fill="#9da69d"><circle cx="60" cy="206.9" r="6"/><circle cx="169" cy="170.8" r="6"/><circle cx="550" cy="36" r="6"/></g>
+<g fill="#72d572"><circle cx="60" cy="222.9" r="6"/><circle cx="169" cy="222.9" r="6"/><circle cx="550" cy="222.9" r="6"/></g>
+<text x="462" y="42" text-anchor="end" fill="#f1f4ef">one long file 18,864</text>
+<text x="550" y="206" text-anchor="end" fill="#72d572">Nexus 848</text>
+<text x="40" y="42" fill="#9da69d">tokens</text>
+</svg>

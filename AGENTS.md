@@ -30,6 +30,8 @@ Important files:
 - `app/page.tsx`: page structure and portfolio copy
 - `app/globals.css`: design tokens, layout, responsive rules, and interaction styling
 - `app/components/observatory-project.tsx`: Observatory project card, video behavior, description, and project details
+- `app/components/karu-project.tsx`: karu project card; its clips come from `scripts/record-karu.mjs`
+- `app/data/small-projects.ts`: the row of smaller projects
 - `app/components/section-label.tsx`: numbered section labels
 - `app/components/icons.tsx`: shared social icons
 - `app/data/skills.ts`: competency groups and assets

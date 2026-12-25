@@ -121,11 +121,21 @@ Projects are the visual focus of the portfolio.
 - Technology marks should be recognizable and visually balanced, not presented as a row of heavy boxed badges.
 - The GitHub mark includes the small green external-link arrow to communicate that the card opens another site.
 
+### karu's clip
+
+- The poster and both clips are recorded from the karu demo with `scripts/record-karu.mjs`, never drawn. Record them again when the demo changes.
+- Desktop shows a light and a dark phone side by side. Up to `620px` the card uses the 4:5 clip and poster with one phone.
+
+### Smaller projects
+
+- Finished smaller projects sit in one row of three under the main cards: a still picture, the title on the same scrim, a summary that is always visible and one line saying what it was built with. No video and no hover description.
+- A project gets a card here when it is finished and has something real to show. Link only public repositories.
+
 ### Hover and focus
 
 - Hovering or focusing anywhere within the complete project entry starts the project video and reveals the description.
 - Moving from the media card into the description keeps playback active.
-- Leaving the entry pauses playback and resets it.
+- Leaving the entry pauses playback and resets it. The description stays open until the pointer reaches another main project or leaves Projects, so the smaller projects below do not move away from the pointer.
 - The poster-to-video change is a short opacity transition.
 - Do not darken, dim, blur, or scale the project media on hover.
 - Do not hide the title, subtitle, technologies, or GitHub indicator until hover.

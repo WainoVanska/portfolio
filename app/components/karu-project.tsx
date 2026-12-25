@@ -125,7 +125,8 @@ export function KaruProject() {
         aria-describedby="karu-summary"
       >
         <div className="project-media" aria-hidden="true">
-          {/* Laptop poster 16:10; up to 620px, where the card becomes 440px tall, the 4:5 phone poster. */}
+          {/* Laptop poster 16:10; up to 620px, where the card becomes 440px tall, the 4:5 phone poster and clip.
+              Both are recorded from the demo with scripts/record-karu.mjs. */}
           <picture>
             <source media="(max-width: 620px)" srcSet="/media/karu_poster_phone.jpg" />
             <Image
@@ -139,14 +140,15 @@ export function KaruProject() {
           </picture>
           <video
             ref={videoRef}
-            className={`project-video${isPlaying ? " is-playing" : ""}`}
-            src="/media/karu_showcase.mp4"
-            poster="/media/karu_poster.jpg"
+            className={`project-video karu-poster${isPlaying ? " is-playing" : ""}`}
             muted
             loop
             playsInline
             preload="metadata"
-          />
+          >
+            <source media="(max-width: 620px)" src="/media/karu_showcase_phone.mp4" type="video/mp4" />
+            <source src="/media/karu_showcase.mp4" type="video/mp4" />
+          </video>
         </div>
 
         <div className="project-card-content">
@@ -174,20 +176,19 @@ export function KaruProject() {
           <h3 id="karu-writeup-title">Description</h3>
 
           <p id="karu-summary">
-            Study one word at a time on the web, in a Chrome side panel or on
-            Android (in progress): guess the meaning, reveal it, rate it Again
-            or Good, and FSRS schedules the next review. It works offline and
-            syncs between devices.
+            karu teaches beginners the 5,000 most useful Japanese words. Guess
+            a word, show the answer, rate it Again or Good, and FSRS schedules
+            the next review. It runs on the web, in a Chrome side panel and on
+            Android (in progress), works offline and syncs between devices.
           </p>
 
           <p>
             The karu 5000 deck is ranked by frequency in 175 million words of
-            subtitles, novels, web pages and social posts. On five texts it was
-            not built from (conversation, graded readers, social posts,
-            Wikipedia and literature), its first 1,500 words cover more of every
-            text than a popular beginner deck of the same size, from 73% vs 69%
-            on conversation to 50% vs 33% on Wikipedia. You can try the same
-            check on{" "}
+            subtitles, novels, web pages and social posts. I tested it against
+            five popular decks on five kinds of text it was not built from.
+            With the same number of words, karu covered more every time: its
+            first 1,500 cover 73% of everyday sentences and 47% of Wikipedia,
+            against 69% and 33% for Kaishi 1.5k. You can try the same check on{" "}
             <a
               href="https://karu-demo.vercel.app/#coverage"
               target="_blank"
@@ -225,7 +226,7 @@ export function KaruProject() {
               </div>
               <div>
                 <dt>Status</dt>
-                <dd>In development</dd>
+                <dd>In development. The demo shows the new Android design with 40 words.</dd>
               </div>
               <div>
                 <dt>Team</dt>

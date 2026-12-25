@@ -7,6 +7,8 @@ import { INTRO_ENABLED } from "./components/intro-state";
 import { SiteHeader } from "./components/site-header";
 import { ObservatoryProject } from "./components/observatory-project";
 import { KaruProject } from "./components/karu-project";
+import { ProjectSection } from "./components/project-section";
+import { SmallProjects } from "./components/small-projects";
 import { SectionLabel } from "./components/section-label";
 import { SectionReveal } from "./components/section-reveal";
 import { skillGroups } from "./data/skills";
@@ -26,14 +28,16 @@ export default function Home() {
           <HeroIntroduction />
         </section>
 
-        <section className="projects shell section" id="projects">
+        <ProjectSection>
           <SectionLabel number="01" title="Projects" />
 
           <div className="project-grid">
             <ObservatoryProject />
             <KaruProject />
           </div>
-        </section>
+
+          <SmallProjects />
+        </ProjectSection>
 
         <section className="skills shell section" id="skills">
           <SectionLabel number="02" title="Competencies" />
