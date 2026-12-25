@@ -31,7 +31,7 @@ export const smallProjects: SmallProject[] = [
     width: 544,
     height: 340,
     summary:
-      "Checks the hiring systems of the companies you choose and posts new internships and junior jobs to your Discord, ranked, with the reasons. Free to copy and set up in 5 minutes.",
+      "Checks the hiring systems of the companies you choose and posts new internships and junior jobs to your Discord, ranked, with the reasons. It can be set up in 5 minutes.",
     builtWith: "Python, GitHub Actions, Claude Code",
     href: "https://github.com/WainoVanska/insidejob",
   },
