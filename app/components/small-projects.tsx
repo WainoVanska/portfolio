@@ -5,7 +5,7 @@ import { GitHubIcon } from "./icons";
 export function SmallProjects() {
   return (
     <div className="small-projects">
-      <h2 className="small-projects-label">Smaller projects</h2>
+      <h2 className="small-projects-label">More projects</h2>
 
       <ul className="small-project-grid">
         {smallProjects.map((project) => {

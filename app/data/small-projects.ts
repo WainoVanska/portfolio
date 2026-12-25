@@ -20,8 +20,8 @@ export const smallProjects: SmallProject[] = [
     width: 960,
     height: 600,
     summary:
-      "The final scene of the book, rendered with my own build of its ray tracer. I typed the code by hand while following along: antialiasing, matte, metal and glass materials, and depth of field.",
-    builtWith: "C++ · 500 samples per pixel",
+      "I read through the book Ray Tracing in One Weekend and implemented the code in it. The picture is the book’s final scene, rendered with that code.",
+    builtWith: "C++",
   },
   {
     id: "insidejob",

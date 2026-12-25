@@ -126,9 +126,9 @@ Projects are the visual focus of the portfolio.
 - The poster and both clips are recorded from the karu demo with `scripts/record-karu.mjs`, never drawn. Record them again when the demo changes.
 - Desktop shows a light and a dark phone side by side. Up to `620px` the card uses the 4:5 clip and poster with one phone.
 
-### Smaller projects
+### More projects
 
-- Finished smaller projects sit in one row of three under the main cards: a still picture, the title on the same scrim, a summary that is always visible and one line saying what it was built with. No video and no hover description.
+- Finished smaller projects sit under the label "More projects", in one row of three under the main cards: a still picture, the title on the same scrim, a summary that is always visible and one line saying what it was built with. No video and no hover description.
 - A project gets a card here when it is finished and has something real to show. Link only public repositories.
 
 ### Hover and focus
